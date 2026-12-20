@@ -30,7 +30,7 @@
                     "name": "Recommencer",
                     "type": "Button",
                     "id": "c7d27536-1b4f-430e-bb44-58f5b165a737",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "Press",
                     "initialStateCheck": false,
@@ -116,28 +116,6 @@
                 },
                 {
                     "name": "",
-                    "id": "daba33a1-ad0c-4742-a909-43ad1cdfbeb6",
-                    "path": "<Gamepad>/buttonSouth",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Manette",
-                    "action": "Sauter",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "603f3daf-40bd-4854-8724-93e8017f59e3",
-                    "path": "<XRController>/secondaryButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "XR",
-                    "action": "Sauter",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "94b149d9-69bc-4aba-9534-15beecdc6a07",
                     "path": "<Keyboard>/r",
                     "interactions": "",
@@ -149,33 +127,11 @@
                 },
                 {
                     "name": "",
-                    "id": "e6f6ef54-5cd6-43e9-8d9c-40c7be45052f",
-                    "path": "<Gamepad>/select",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Manette",
-                    "action": "Recommencer",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "be36fa4e-283c-47bf-a8c1-74dd4cce7001",
                     "path": "<Keyboard>/escape",
                     "interactions": "",
                     "processors": "",
                     "groups": "Clavier&Souris",
-                    "action": "Pause",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "3e277729-b22a-438b-823a-c55ffd1b6bf2",
-                    "path": "<Gamepad>/start",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Manette",
                     "action": "Pause",
                     "isComposite": false,
                     "isPartOfComposite": false

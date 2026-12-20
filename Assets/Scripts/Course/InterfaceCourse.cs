@@ -83,7 +83,7 @@ public class InterfaceCourse : MonoBehaviour
 
     public void ChangerVolume(float volume)
     {
-        mixeurAudio.SetFloat("VolumeGeneral", Mathf.Log10(Mathf.Max(volume, 0.0001f)) * 20.0f);
+        mixeurAudio.SetFloat("VolumeGeneral", Mathf.Log10(volume) * 20.0f);
     }
 
     public void ChangerAffichageAide(bool afficher)
