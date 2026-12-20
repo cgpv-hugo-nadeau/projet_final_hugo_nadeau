@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PlateformeMobile_Difficile
+  m_Controller: {fileID: 9100000, guid: d4e02449b0dcb3240ae7b73a23cb6d41, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 07a8b4966667ca9418364d2d7be776b7, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e8cea6b0b853c5340be311f7a048bd8b, type: 2}
